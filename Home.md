@@ -1,2 +1,1 @@
-
-see [[Link Text|CIKM 2016]]
+knn4qa is a learning-to-rank pipeline, which is a part of the project where we study applicability of k-nearest neighbor (k-NN) search methods in IR and QA applications. Currently, this repository hosts software for our CIKM'16 paper. Detailed instructions **will be** [[provided on this page|CIKM 2016]]
