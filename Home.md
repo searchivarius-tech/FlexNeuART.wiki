@@ -6,6 +6,6 @@ Currently, this repository hosts software to reproduce our CIKM'16 paper. Detail
 # License
 The code written by us (both this repository and NMSLIB) is distributed under [[Apache 2 license|http://www.apache.org/licenses/LICENSE-2.0]]. We also use Apache Lucene, Apache UIMA, Apache Thrift, DKPRO core, and Clear NLP, which have the same license. The RankLib library uses [a BSD license](http://people.cs.umass.edu/~vdang/ranklib_license.html). Finally, we use Stanford NLP as well as a modified versions of [Manaal Faruqui's retrofitting script](https://github.com/mfaruqui/retrofitting). These modules ship with [a GNU license](https://github.com/mfaruqui/retrofitting/blob/master/LICENSE).
 
-We may also free software components of unknown license, in particular, [Giza++](https://github.com/moses-smt/giza-pp), [Sparse Hash](https://github.com/sparsehash/sparsehash), [trec_eval](https://github.com/usnistgov/trec_eval). 
+We may also free software components of unknown license, in particular, [GIZA++](https://github.com/moses-smt/giza-pp), [Sparse Hash](https://github.com/sparsehash/sparsehash), [trec_eval](https://github.com/usnistgov/trec_eval). 
 
 Last, but not least, there are a number of less important employed packages ([see the POM file](https://github.com/oaqa/knn4qa/blob/master/pom.xml)), which may have their own licenses different from Apache 2.
