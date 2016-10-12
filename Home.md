@@ -8,4 +8,4 @@ The code written by us (both this repository and NMSLIB) is distributed under [[
 
 We may also free software components of unknown license, in particular, [Giza++](https://github.com/moses-smt/giza-pp), [Sparse Hash](https://github.com/sparsehash/sparsehash), [trec_eval](https://github.com/usnistgov/trec_eval). 
 
-Last, but not least, there are a number of employed packages ([see the POM file](https://github.com/oaqa/knn4qa/blob/master/pom.xml)), which may have their own licenses different from Apache 2.
+Last, but not least, there are a number of less important employed packages ([see the POM file](https://github.com/oaqa/knn4qa/blob/master/pom.xml)), which may have their own licenses different from Apache 2.
