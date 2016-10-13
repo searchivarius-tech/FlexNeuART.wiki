@@ -1,7 +1,7 @@
 # Overview
 This repository hosts a learning-to-rank retrieval (and re-ranking) **pipeline**, which is a part of [the project](http://www.lti.cs.cmu.edu/PGraph) where we study applicability of k-nearest neighbor (k-NN) search methods to IR and QA applications. 
 
-Currently, this repository hosts software to reproduce our CIKM'16 paper. Detailed instructions are [[provided on this page|CIKM 2016]]. We do our best to provide you the nearly exact set of scripts and apps for reproduction. However, something might have slipped through cracks. In the case of a problem, feel free to nudge us (e.g., via the GitHub issue tracker for this project).
+Currently, this repository hosts software to reproduce our CIKM'16 paper. Detailed instructions are [[provided on this page|CIKM 2016]]. We do our best to provide you the nearly exact set of scripts and apps for reproduction. However, something might have slipped through cracks. If you encounter a problem, feel free to nudge us (e.g., via the GitHub issue tracker for this project).
 
 # License
 The code written by us (both this repository and NMSLIB) is distributed under [[Apache 2 license|http://www.apache.org/licenses/LICENSE-2.0]]. We also use Apache Lucene, Apache UIMA, Apache Thrift, DKPRO core, and Clear NLP, which have the same license. The RankLib library uses [a BSD license](http://people.cs.umass.edu/~vdang/ranklib_license.html). Finally, we use Stanford NLP as well as a modified versions of [Manaal Faruqui's retrofitting script](https://github.com/mfaruqui/retrofitting). These modules ship with [a GNU license](https://github.com/mfaruqui/retrofitting/blob/master/LICENSE).
