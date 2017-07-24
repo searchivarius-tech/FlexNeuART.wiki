@@ -1,5 +1,5 @@
 # Overview
-This repository hosts a learning-to-rank retrieval (and re-ranking) **pipeline**, which is a part of [the project](http://www.lti.cs.cmu.edu/PGraph) where we study applicability of k-nearest neighbor (k-NN) search methods to IR and QA applications. 
+This repository hosts a learning-to-rank retrieval (and re-ranking) **pipeline**, which is a part of the PGraph project where we study applicability of k-nearest neighbor (k-NN) search methods to IR and QA applications. This project is supported primarily by the NSF grant **#1618159** : "[Matching and Ranking via Proximity Graphs: Applications to Question Answering and Beyond](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1618159&HistoricalAwards=false)".
 
 Currently, this repository hosts software to reproduce our CIKM'16 paper: [L. Boytsov, D. Novak, Y. Malkov, E. Nyberg  (2016). *Off the Beaten Path: Let’s Replace Term-Based Retrieval
 with k-NN Search*, to appear in proceedings CIKM'16](http://boytsov.info/pubs/cikm2016.pdf). Detailed instructions are [[provided on this page|knn4qa @ CIKM 2016]]. We do our best to provide you the nearly exact set of scripts and apps for reproduction. However, something might have slipped through cracks. If you encounter a problem, feel free to nudge us (e.g., via the GitHub issue tracker for this project).
