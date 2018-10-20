@@ -4,7 +4,7 @@ This repository hosts a learning-to-rank retrieval (and re-ranking) **pipeline**
 Currently, this repository hosts:
 
 1. Software to reproduce our CIKM'16 paper: [L. Boytsov, D. Novak, Y. Malkov, E. Nyberg  (2016). *Off the Beaten Path: Let’s Replace Term-Based Retrieval
-with k-NN Search*, CIKM'16](http://boytsov.info/pubs/cikm2016.pdf). Detailed instructions are [[provided on this page|knn4qa @ CIKM 2016]]. We do our best to provide you the nearly exact set of scripts and apps for reproduction. However, something might have slipped through cracks. If you encounter a problem, feel free to nudge us (e.g., via the GitHub issue tracker for this project).
+with k-NN Search*, CIKM'16](http://boytsov.info/pubs/cikm2016.pdf). Detailed instructions are [[provided on this page|knn4qa @ CIKM 2016]]. 
 
 2. [Software used in the dissertation](https://github.com/oaqa/knn4qa/blob/bigger_reruns) of Leonid Boytsov: ["Efficient and Accurate Non-Metric k-NN Search with Applications to Text Matching"](http://boytsov.info/pubs/thesis_boytsov.pdf). A summary of this work is given in the [following blog post.](http://searchivarius.org/blog/efficient-and-accurate-non-metric-k-nn-search-applications-text-matching-we-need-more-k-nn).
 
